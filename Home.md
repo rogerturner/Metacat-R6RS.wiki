@@ -23,3 +23,14 @@ Online Proceedings of the 1996 Midwest Artificial Intelligence and Cognitive Sci
 
 Mitchell, M. (2001) [Analogy-Making as a Complex Adaptive System](https://melaniemitchell.me/PapersContent/amcas.pdf). In L. Segel and I. Cohen (editors), Design Principles for the Immune System and Other Distributed Autonomous Systems. New York: Oxford University Press, 2001.
 
+## Metacat 1997-2006
+
+Marshall, J. B. (1997) [From Copycat to Metacat: Developing a Self-Watching Framework for Analogy-Making](https://www.cogsci.indiana.edu/pub/marshall.from-copycat-to-metacat.ps), Indiana University
+
+Marshall, J. B. (1999) [Metacat: A self-watching cognitive architecture for analogy-making and high-level perception](http://science.slc.edu/jmarshall/metacat/dissertation.pdf), Indiana University
+
+Marshall, J. B. (2002) [Metacat: A Self-Watching Cognitive Architecture for Analogy-Making](https://escholarship.org/uc/item/3vc7r0b6), Proceedings of the Annual Meeting of the Cognitive Science Society, 24(24)
+
+Marshall, J. B. (2002) [Metacat: A Program That Judges Creative Analogies in a Microworld](http://science.slc.edu/~jmarshall/papers/ecai02.pdf)
+
+Marshall, J. B. (2006) [A self-watching model of analogy-making and perception](http://turing.slc.edu/~jmarshall/papers/metacat-jetai-published.pdf), Journal of Experimental & Theoretical Artificial Intelligence, Vol. 18, No. 3
